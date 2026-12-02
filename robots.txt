@@ -1,6 +1,7 @@
 User-agent: *
 Disallow:
 
+Sitemap: https://j13343sh.github.io/sitemap.xml
 Sitemap: https://j13343sh.github.io/Rune-Factory-Inheritance-Research/sitemap.xml
-Sitemap: https://rf-sitemap-test.pages.dev/sitemap.xml
+Sitemap: https://rf-sitemap-observer.j13343sh.workers.dev/sitemap.xml
 Sitemap: https://rf-sitemap-observer.j13343sh.workers.dev/rf-sitemap.xml
